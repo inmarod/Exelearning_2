@@ -1,0 +1,718 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260524125618DW7VAY</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260524125618UFYZGJ</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value> Proyecto 2º ESO &quot;Every drop counts&quot;</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>&quot;Every drop counts&quot;</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Inmaculada Rodríguez Cañada</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>SDA Inglés 2º ESO
+
+Título : “ Every drop counts “
+
+Se va a trabajar esta situación de aprendizaje en el IES Acebuche de Torredonjimeno , un pueblo de la provincia de Jaén y el grupo al que va destinada esta situación es 2º de ESO A.
+Se trata de un grupo heterogéneo de 20 alumnos que tienen un nivel medio- bajo  en la asignatura de Inglés. Hay 2 alumnos que tienen TDAH y que tienen adaptados los contenidos en Inglés.
+Esta SDA está diseñada para durar 2 semanas, lo que equivale a 8  sesiones (calculando 4 
+horas semanales de Inglés en este nivel ).
+Funciona de forma óptima como un proyecto interdisciplinar que permite conectar el área de Lengua Extranjera (Inglés) con materias científicas, sociales y tecnológicas de 2º de ESO .
+Las materias principales implicadas y sus conexiones clave son: Biología y Geología, Tecnología y Digitalización y Educación en valores cívicos y éticos. 
+Esta SDA se va a explicar y desarrollar en Inglés y en algunos casos se explicarán ciertos aspectos en Castellano. 
+La idea es  integrar el aprendizaje de la lengua inglesa con la concienciación ambiental. El objetivo es que el alumnado desarrolle una conciencia ecológica activa mientras mejora su competencia lingüística en inglés, conectando el uso del idioma con un problema real del planeta.
+El trabajo del alumnado se dividirá en 2 dimensiones : 
+Concienciación y aprendizaje conceptual: valor del recurso, procesos naturales y compromiso social
+Destrezas lingüísticas y digitales: comprensión, producción escrita, expresión oral y competencia digital. 
+
+
+</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1779615651901</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mpjjoxcl-mv24kzc9c</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Página nueva</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Página nueva</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Página nueva</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779613588933-pgxy71r6k</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>2.3. Garantías de derechos digitales</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2.3. Garantías de derechos digitales</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779613588933-pgxy71r6k</odePageId>
+      <odeBlockId>block-1779613595691-03iuoda1i</odeBlockId>
+      <blockName>Garantías de derechos digitales</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779613588933-pgxy71r6k</odePageId>
+          <odeBlockId>block-1779613595691-03iuoda1i</odeBlockId>
+          <odeIdeviceId>idevice-1779613595688-eh0fh9d1e</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="23-garantias-de-derechos-digitales.html" title="Licencias alumnado">Licencias y Seguridad</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779613595688-eh0fh9d1e","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"exe-node:page-1779613588933-pgxy71r6k\" title=\"Licencias alumnado\">Licencias y Seguridad</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1779613588933-pgxy71r6k</odePageId>
+      <odeBlockId>block-1779620030407-zsi74181h</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779613588933-pgxy71r6k</odePageId>
+          <odeBlockId>block-1779620030407-zsi74181h</odeBlockId>
+          <odeIdeviceId>idevice-1779620030404-g8pi0h437</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">&nbsp;Proyecto 2º ESO "Every drop counts"</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">SDA Inglés 2º ESO
+
+Título : “ Every drop counts “
+
+Se va a trabajar esta situación de aprendizaje en el IES Acebuche de Torredonjimeno , un pueblo de la provincia de Jaén y el grupo al que va destinada esta situación es 2º de ESO A.
+Se trata de un grupo heterogéneo de 20 alumnos que tienen un nivel medio- bajo  en la asignatura de Inglés. Hay 2 alumnos que tienen TDAH y que tienen adaptados los contenidos en Inglés.
+Esta SDA está diseñada para durar 2 semanas, lo que equivale a 8  sesiones (calculando 4 
+horas semanales de Inglés en este nivel ).
+Funciona de forma óptima como un proyecto interdisciplinar que permite conectar el área de Lengua Extranjera (Inglés) con materias científicas, sociales y tecnológicas de 2º de ESO .
+Las materias principales implicadas y sus conexiones clave son: Biología y Geología, Tecnología y Digitalización y Educación en valores cívicos y éticos. 
+Esta SDA se va a explicar y desarrollar en Inglés y en algunos casos se explicarán ciertos aspectos en Castellano. 
+La idea es  integrar el aprendizaje de la lengua inglesa con la concienciación ambiental. El objetivo es que el alumnado desarrolle una conciencia ecológica activa mientras mejora su competencia lingüística en inglés, conectando el uso del idioma con un problema real del planeta.
+El trabajo del alumnado se dividirá en 2 dimensiones : 
+Concienciación y aprendizaje conceptual: valor del recurso, procesos naturales y compromiso social
+Destrezas lingüísticas y digitales: comprensión, producción escrita, expresión oral y competencia digital. 
+
+
+</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Inmaculada Rodríguez Cañada</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779614126005-bmzep9vtg</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>4.1. Herramienta para el producto final</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4.1. Herramienta para el producto final</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779614126005-bmzep9vtg</odePageId>
+      <odeBlockId>block-1779614129208-xglmoufnb</odeBlockId>
+      <blockName>Herramienta para el producto final</blockName>
+      <iconName>arts</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779614126005-bmzep9vtg</odePageId>
+          <odeBlockId>block-1779614129208-xglmoufnb</odeBlockId>
+          <odeIdeviceId>idevice-1779614129205-jlmks9gh5</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En mi opinión el uso de Canva en una Situación de Aprendizaje de Inglés para 2º de ESO permite diseñar materiales visuales, interactivos  y colaborativos que aumentan la motivación del alumnado ya que es muy fácil de usar y  los alumnos ven sus trabajos realizados en poco tiempo. El objetivo principal es lograr un aprendizaje significativo, donde los estudiantes utilicen el idioma real para comunicarse y crear, pasando de ser receptores pasivos a creadores activos.</p>
+<p>Las ventajas del uso de esta herramienta digital es que favorece el Diseño Universal para el Aprendizaje (DUA), el ttabajo colaborativo, como he comentado anteriormente  y fomenta las competencias clave mientras desarrollan la expresión oral y escrita en Inglés. Considero que Canva es muy versátil ya que cualquier alumno puede tener acceso a esta herramienta  con los ordenadores o tablets de mi centro educativo con acceso a internet. Por otro lado, la edad y la competencia digital de este grupo de  alumnos de 2º ESO son las adecuadas para el correcto uso de la misma.</p>
+<p>En conclusión, esta herramienta transforma la clásica clase de gramática en un entorno inmersivo. El objetivo no es solo que los alumnos sepan inglés, sino que lo utilicen con un propósito real comunicativo (escribir textos persuasivos, resumir información o exponer sus ideas visualmente). Además, con la función de Canva IA, se pueden generar fichas de trabajo (worksheets) o presentaciones alineadas al currículo en mucho menos tiempo.</p>
+<p> <br /> <br /> </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779614129205-jlmks9gh5","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En mi opinión el uso de Canva en una Situación de Aprendizaje de Inglés para 2º de ESO permite diseñar materiales visuales, interactivos  y colaborativos que aumentan la motivación del alumnado ya que es muy fácil de usar y  los alumnos ven sus trabajos realizados en poco tiempo. El objetivo principal es lograr un aprendizaje significativo, donde los estudiantes utilicen el idioma real para comunicarse y crear, pasando de ser receptores pasivos a creadores activos.</p>\n<p>Las ventajas del uso de esta herramienta digital es que favorece el Diseño Universal para el Aprendizaje (DUA), el ttabajo colaborativo, como he comentado anteriormente  y fomenta las competencias clave mientras desarrollan la expresión oral y escrita en Inglés. Considero que Canva es muy versátil ya que cualquier alumno puede tener acceso a esta herramienta  con los ordenadores o tablets de mi centro educativo con acceso a internet. Por otro lado, la edad y la competencia digital de este grupo de  alumnos de 2º ESO son las adecuadas para el correcto uso de la misma.</p>\n<p>En conclusión, esta herramienta transforma la clásica clase de gramática en un entorno inmersivo. El objetivo no es solo que los alumnos sepan inglés, sino que lo utilicen con un propósito real comunicativo (escribir textos persuasivos, resumir información o exponer sus ideas visualmente). Además, con la función de Canva IA, se pueden generar fichas de trabajo (worksheets) o presentaciones alineadas al currículo en mucho menos tiempo.</p>\n<p> <br /> <br /> </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779614341342-ifl9vuxdu</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>5.1 Herramientas de Curación de contenido</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5.1 Herramientas de Curación de contenido</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779614341342-ifl9vuxdu</odePageId>
+      <odeBlockId>block-1779614362507-iug8ory8b</odeBlockId>
+      <blockName>Herramientas de Curación del contenido</blockName>
+      <iconName>diary</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779614341342-ifl9vuxdu</odePageId>
+          <odeBlockId>block-1779614362507-iug8ory8b</odeBlockId>
+          <odeIdeviceId>idevice-1779614362504-8pb5ur9mj</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://padlet.com/inmaro76/every-drop-counts-v4u1cpzbcy3272l4" title="Every Drop Counts , Padlet">https://padlet.com/inmaro76/every-drop-counts-v4u1cpzbcy3272l4</a></p>
+<p><a href="https://wakelet.com/wake/EHnyDnH63G4GXz9HV2j7K" title="Curación del contenido, Gestión en el aula">https://wakelet.com/wake/EHnyDnH63G4GXz9HV2j7K</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779614362504-8pb5ur9mj","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://padlet.com/inmaro76/every-drop-counts-v4u1cpzbcy3272l4\" title=\"Every Drop Counts , Padlet\">https://padlet.com/inmaro76/every-drop-counts-v4u1cpzbcy3272l4</a></p>\n<p><a href=\"https://wakelet.com/wake/EHnyDnH63G4GXz9HV2j7K\" title=\"Curación del contenido, Gestión en el aula\">https://wakelet.com/wake/EHnyDnH63G4GXz9HV2j7K</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779614906991-8dunph8ft</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>6.1 Asociamos Tareas a Criterios de Evaluación</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6.1 Asociamos Tareas a Criterios de Evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779614906991-8dunph8ft</odePageId>
+      <odeBlockId>block-1779614911290-1fnezwk4z</odeBlockId>
+      <blockName>Asociamos Tareas a Criterios de Evaluación</blockName>
+      <iconName>draw</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779614906991-8dunph8ft</odePageId>
+          <odeBlockId>block-1779614911290-1fnezwk4z</odeBlockId>
+          <odeIdeviceId>idevice-1779614911287-ootk5p9pe</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://docs.google.com/document/d/1O_rjUCYLP0mSUXZpNB93O4wfocrPcfHYURNvRL8CCaI/edit?usp=sharing">https://docs.google.com/document/d/1O_rjUCYLP0mSUXZpNB93O4wfocrPcfHYURNvRL8CCaI/edit?usp=sharing</a></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779614911287-ootk5p9pe","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://docs.google.com/document/d/1O_rjUCYLP0mSUXZpNB93O4wfocrPcfHYURNvRL8CCaI/edit?usp=sharing\">https://docs.google.com/document/d/1O_rjUCYLP0mSUXZpNB93O4wfocrPcfHYURNvRL8CCaI/edit?usp=sharing</a></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779615238784-p7im95ab1</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>7.1 Línea Temporal para la Organización</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>7.1 Línea Temporal para la Organización</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779615238784-p7im95ab1</odePageId>
+      <odeBlockId>block-1779615243091-wet43w8a1</odeBlockId>
+      <blockName>Mapa conceptual</blockName>
+      <iconName>english</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779615238784-p7im95ab1</odePageId>
+          <odeBlockId>block-1779615243091-wet43w8a1</odeBlockId>
+          <odeIdeviceId>idevice-1779615243088-3ple0jlt5</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://docs.google.com/document/d/1O_rjUCYLP0mSUXZpNB93O4wfocrPcfHYURNvRL8CCaI/edit?usp=sharing">https://docs.google.com/document/d/1O_rjUCYLP0mSUXZpNB93O4wfocrPcfHYURNvRL8CCaI/edit?usp=sharing</a></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779615243088-3ple0jlt5","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://docs.google.com/document/d/1O_rjUCYLP0mSUXZpNB93O4wfocrPcfHYURNvRL8CCaI/edit?usp=sharing\">https://docs.google.com/document/d/1O_rjUCYLP0mSUXZpNB93O4wfocrPcfHYURNvRL8CCaI/edit?usp=sharing</a></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779615350102-ny7pt8k0z</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>8.1 Instrumentos de Evaluación</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>8.1 Instrumentos de Evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779615350102-ny7pt8k0z</odePageId>
+      <odeBlockId>block-1779615351950-qie0gtrsf</odeBlockId>
+      <blockName>Instrumentos de evalución</blockName>
+      <iconName>file</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779615350102-ny7pt8k0z</odePageId>
+          <odeBlockId>block-1779615351950-qie0gtrsf</odeBlockId>
+          <odeIdeviceId>idevice-1779615351948-mt0rxvo9w</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://educacionadistancia.juntadeandalucia.es/profesorado/pluginfile.php/2872110/assignsubmission_file/submission_files/5176961/Instrumentos%20de%20evaluaci%C3%B3n%20con%20enlaces%20PDF.pdf?forcedownload=1" title="8.1 Instrumentos de evaluación">https://educacionadistancia.juntadeandalucia.es/profesorado/pluginfile.php/2872110/assignsubmission_file/submission_files/5176961/Instrumentos%20de%20evaluaci%C3%B3n%20con%20enlaces%20PDF.pdf?forcedownload=1</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779615351948-mt0rxvo9w","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://educacionadistancia.juntadeandalucia.es/profesorado/pluginfile.php/2872110/assignsubmission_file/submission_files/5176961/Instrumentos%20de%20evaluaci%C3%B3n%20con%20enlaces%20PDF.pdf?forcedownload=1\" title=\"8.1 Instrumentos de evaluación\">https://educacionadistancia.juntadeandalucia.es/profesorado/pluginfile.php/2872110/assignsubmission_file/submission_files/5176961/Instrumentos%20de%20evaluaci%C3%B3n%20con%20enlaces%20PDF.pdf?forcedownload=1</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779617467468-uwsm17yjb</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>9. Guía didáctica</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>9. Guía didáctica</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779617467468-uwsm17yjb</odePageId>
+      <odeBlockId>block-1779617474742-s99b21lit</odeBlockId>
+      <blockName>T9. Guía Didáctica</blockName>
+      <iconName>objectives</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779617467468-uwsm17yjb</odePageId>
+          <odeBlockId>block-1779617474742-s99b21lit</odeBlockId>
+          <odeIdeviceId>idevice-1779617474740-digen1jb2</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En esta guía didáctico incluyo las tareas de mi proyecto asociadas a los criterios de evaluación, así como las competencias específicas.</p>
+<p>Para facilitar la aplicación de una Situación de Aprendizaje (SDA) de Inglés en 2º de ESO por parte de cualquier miembro del profesorado, es fundamental estructurar los elementos curriculares de forma clara y ofrecer pautas didácticas directas.<br /></p>
+<p><em>Observaciones para el Profesorado</em><br />Nivel Heterogéneo: El aula de 2º de ESO suele presentar una gran brecha de nivel ya que algunos alumnos van a clases particulares y tienen un nivel más alto que aquellos que no han ido nunca a una academia.<br />Gestión del Aula: Las tareas de producción oral (ej. debates, juegos de rol) requieren un control estricto del ruido y del tiempo.<br />Uso del Idioma: Priorizar el uso del inglés como lengua vehicular, recurriendo al castellano solo para aclaraciones críticas de gramática.<br />Foco en el Proceso: Evaluar el progreso diario y el trabajo en equipo, no solo el examen o producto final.</p>
+<p><em>Recomendaciones de Aplicación en el Aula</em></p>
+<p>Diseño Universal para el Aprendizaje (DUA)<br />Andamiaje : Proporcionar plantillas de frases y bancos de vocabulario visual para los alumnos con dificultades.<br />Formatos Múltiples: Ofrecer los textos de lectura también en formato de audio para apoyar la comprensión oral.<br />Extensión: Preparar actividades de ampliación para el alumnado de alta capacidad.</p>
+<p><br />Metodología Activa<br />Aprendizaje Cooperativo: Organizar grupos de 4 alumnos con roles fijos (portavoz, secretario, supervisor, coordinador) para el producto final.<br />Gamificación: Introducir herramientas digitales como Kahoot o Quizizz al inicio de la sesión para activar conocimientos previos de forma lúdica.</p>
+<p>Evaluación Formativa<br />Rúbricas Claras: y Autoevaluación. Se debe dedicar los últimos 10 minutos de clase a que el alumnado reflexione sobre su propio aprendizaje mediante una diana de evaluación.</p>
+<p><a href="https://docs.google.com/document/d/1O_rjUCYLP0mSUXZpNB93O4wfocrPcfHYURNvRL8CCaI/edit?usp=sharing">https://docs.google.com/document/d/1O_rjUCYLP0mSUXZpNB93O4wfocrPcfHYURNvRL8CCaI/edit?usp=sharing</a></p>
+<p></p>
+<p><br /> <br /> </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779617474740-digen1jb2","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En esta guía didáctico incluyo las tareas de mi proyecto asociadas a los criterios de evaluación, así como las competencias específicas.</p>\n<p>Para facilitar la aplicación de una Situación de Aprendizaje (SDA) de Inglés en 2º de ESO por parte de cualquier miembro del profesorado, es fundamental estructurar los elementos curriculares de forma clara y ofrecer pautas didácticas directas.<br /></p>\n<p><em>Observaciones para el Profesorado</em><br />Nivel Heterogéneo: El aula de 2º de ESO suele presentar una gran brecha de nivel ya que algunos alumnos van a clases particulares y tienen un nivel más alto que aquellos que no han ido nunca a una academia.<br />Gestión del Aula: Las tareas de producción oral (ej. debates, juegos de rol) requieren un control estricto del ruido y del tiempo.<br />Uso del Idioma: Priorizar el uso del inglés como lengua vehicular, recurriendo al castellano solo para aclaraciones críticas de gramática.<br />Foco en el Proceso: Evaluar el progreso diario y el trabajo en equipo, no solo el examen o producto final.</p>\n<p><em>Recomendaciones de Aplicación en el Aula</em></p>\n<p>Diseño Universal para el Aprendizaje (DUA)<br />Andamiaje : Proporcionar plantillas de frases y bancos de vocabulario visual para los alumnos con dificultades.<br />Formatos Múltiples: Ofrecer los textos de lectura también en formato de audio para apoyar la comprensión oral.<br />Extensión: Preparar actividades de ampliación para el alumnado de alta capacidad.</p>\n<p><br />Metodología Activa<br />Aprendizaje Cooperativo: Organizar grupos de 4 alumnos con roles fijos (portavoz, secretario, supervisor, coordinador) para el producto final.<br />Gamificación: Introducir herramientas digitales como Kahoot o Quizizz al inicio de la sesión para activar conocimientos previos de forma lúdica.</p>\n<p>Evaluación Formativa<br />Rúbricas Claras: y Autoevaluación. Se debe dedicar los últimos 10 minutos de clase a que el alumnado reflexione sobre su propio aprendizaje mediante una diana de evaluación.</p>\n<p><a href=\"https://docs.google.com/document/d/1O_rjUCYLP0mSUXZpNB93O4wfocrPcfHYURNvRL8CCaI/edit?usp=sharing\">https://docs.google.com/document/d/1O_rjUCYLP0mSUXZpNB93O4wfocrPcfHYURNvRL8CCaI/edit?usp=sharing</a></p>\n<p></p>\n<p><br /> <br /> </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779617973273-p144ihm2s</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>10. Nodo final o Créditos</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>10. Nodo final o Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>10. Nodo final o Créditos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779617973273-p144ihm2s</odePageId>
+      <odeBlockId>block-1779617975630-1qv0vbh8j</odeBlockId>
+      <blockName>10. Créditos</blockName>
+      <iconName>file</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779617973273-p144ihm2s</odePageId>
+          <odeBlockId>block-1779617975630-1qv0vbh8j</odeBlockId>
+          <odeIdeviceId>idevice-1779617975628-hr1ukiyyj</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Esta SDA para 2º ESO "Every drop counts" es un trabajo interdisciplinar entre las materias de Inglés y Ciencias de la Naturaleza. </p>
+<p>He ido desarrollando apartado por apartado todos los aspectos que pueden ser de utilidad a mis alumnos de este nivel y a mis compañeros del departamento de idiomas.</p>
+<p>La licencia de uso y la autoría de esta SDA pertenecen a Inma Rodríguez Cañada tal y como está publicado en exelearning.</p>
+<p><br /></p>
+<p></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779617975628-hr1ukiyyj","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Esta SDA para 2º ESO \"Every drop counts\" es un trabajo interdisciplinar entre las materias de Inglés y Ciencias de la Naturaleza. </p>\n<p>He ido desarrollando apartado por apartado todos los aspectos que pueden ser de utilidad a mis alumnos de este nivel y a mis compañeros del departamento de idiomas.</p>\n<p>La licencia de uso y la autoría de esta SDA pertenecen a Inma Rodríguez Cañada tal y como está publicado en exelearning.</p>\n<p><br /></p>\n<p></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
